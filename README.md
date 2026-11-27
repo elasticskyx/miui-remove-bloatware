@@ -1,3 +1,7 @@
+## ARCHIVED:
+This method is no longer recommended. Just use the [Canta](https://github.com/samolego/Canta) and [Shizuku](https://github.com/RikkaApps/Shizuku) apps on Android to remove any bloatware.
+
+--
 # Steps to remove MIUI Bloatware using Windows 10 or later
 To protect my privacy, save space, optimize battery life and improve the user experience… I found an easy way to remove redundant system apps without root or unlocking the bootloader. This should work on MIUI version 12, 13, 14 or higher.
 
